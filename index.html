@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Kanban Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-area">
+            <h1>Job Kanban <span>Dashboard</span></h1>
+        </div>
+        <div class="search-area">
+            <input type="text" id="orgSearch" placeholder="Search organizations...">
+        </div>
+    </header>
+
+    <main id="kanbanBoard" class="kanban-board">
+        <!-- Lanes will be injected here -->
+        <div class="loading">Loading Job Data...</div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Environments
+.env
+crawl4ai_venv/
+__pycache__/
+*.json
+!job-kanban-project/data/jobs_data.json
